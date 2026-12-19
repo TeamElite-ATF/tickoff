@@ -1,0 +1,38 @@
+# .github/ISSUE_TEMPLATE/bug.yml
+name: Bug
+description: Report something that does not work
+title: "bug: "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where it happens
+      options:
+        - Live URL
+        - Vercel preview
+        - Local
+    validations:
+      required: true
+  - type: input
+    id: requirement_id
+    attributes:
+      label: Related requirement ID
+      description: Optional, for example ITEM-3.

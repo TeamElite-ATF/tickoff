@@ -1,0 +1,37 @@
+# .github/ISSUE_TEMPLATE/requirement.yml
+name: Requirement
+description: Track one requirement from docs/requirements.md
+title: "req: "
+body:
+  - type: input
+    id: requirement_id
+    attributes:
+      label: Requirement ID
+      description: The ID from docs/requirements.md, for example AUTH-1.
+    validations:
+      required: true
+  - type: dropdown
+    id: slice
+    attributes:
+      label: Slice
+      options:
+        - auth
+        - lists
+        - items
+        - deploy
+        - docs
+        - stretch
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What must work on the live URL for this to count as done.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Constraints, links or decisions that affect the work.
