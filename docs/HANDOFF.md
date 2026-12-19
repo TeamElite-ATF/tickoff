@@ -6,26 +6,25 @@ Single source of truth for project state across sessions. Update it in every pul
 ## Snapshot (Dec 19, 2026)
 
 - Repo `TeamElite-ATF/tickoff`: public, MIT, created with initial commit `92df0ed`.
-- Documentation skeleton added (README, CONTRIBUTING, `docs/`, issue and pull request templates).
-- No app scaffold, database, deployment or test account yet.
+- Documentation skeleton committed as `63d2b69` (README, CONTRIBUTING, `docs/`, issue and pull request templates).
+- Labels and one issue per requirement ID created (39 issues).
+- Next.js 16.5.3 scaffold with Tailwind added (lint and build pass locally). No database, deployment or test account yet.
 
 ## Decisions
 
 - Next.js (App Router, TypeScript), Neon Postgres, Drizzle, Better Auth installed directly, Vercel.
+- Package manager: pnpm.
 - Speed is the priority. Rejected alternatives are in `docs/decisions/0001-stack.md`.
 - The repo name `tickoff` can change if the team prefers another.
 
 ## Next
 
-1. Create labels and one issue per requirement ID in `docs/requirements.md`.
-2. Scaffold Next.js into the repo.
-3. Connect Vercel and deploy the empty shell to get a live HTTPS URL.
-4. Create the Neon project, schema and migrations.
-5. Build auth, then lists, then items.
+1. Connect Vercel and deploy the empty shell to get a live HTTPS URL.
+2. Create the Neon project, schema and migrations.
+3. Build auth, then lists, then items.
 
 ## Open decisions
 
-- Package manager (npm, pnpm or yarn).
 - Submission deadline: the brief does not state a date.
 - Mutation mechanism (Server Actions or Route Handlers): decide in the first lists issue and record an ADR.
 - `CODE_OF_CONDUCT.md`: needs an enforcement contact before it can be added.

@@ -4,7 +4,7 @@
 ## Prerequisites
 
 - Git and the GitHub CLI (`gh`)
-- Node.js, a current LTS release
+- Node.js 24 and pnpm 10, the versions this project is developed with
 - A Neon account (https://console.neon.tech)
 - A Vercel account
 
@@ -31,4 +31,12 @@ Defined in `.env.example`. Copy it to `.env.local` and fill in the values.
 
 ## Local commands
 
-Install, migrate, seed and dev-server commands are added to this file in the same pull request that introduces the scaffold.
+```bash
+pnpm install
+cp .env.example .env.local
+pnpm dev
+```
+
+Fill in `.env.local` using the table above. The dev server runs at http://localhost:3000. Before opening a pull request, run `pnpm lint` and `pnpm build`.
+
+Database migration and seed commands are added with the schema issue.

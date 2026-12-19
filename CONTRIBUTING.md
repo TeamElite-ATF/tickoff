@@ -19,7 +19,7 @@
 
 ## Slices
 
-Work is split by vertical slice so people do not collide: `auth`, `lists`, `items`, `deploy`, `docs`.
+Work is split by vertical slice so people do not collide: `auth`, `lists`, `items`, `deploy`, `ux`, `docs`.
 
 ## Reporting problems
 

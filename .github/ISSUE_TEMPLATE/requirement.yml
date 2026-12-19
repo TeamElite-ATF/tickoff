@@ -19,6 +19,7 @@ body:
         - lists
         - items
         - deploy
+        - ux
         - docs
         - stretch
     validations:
