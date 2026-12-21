@@ -7,7 +7,7 @@
 2. Branch from `main`: `<type>/<issue-number>-<short-name>`, for example `feat/12-create-list`.
 3. Commit with Conventional Commits: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`.
 4. Open a pull request that closes exactly one issue (`Closes #<issue-number>`).
-5. Merge after review. Keep branches short-lived.
+5. The project maintainer approves and merges. Do not push directly to `main`. Keep branches short-lived.
 
 ## Rules
 
