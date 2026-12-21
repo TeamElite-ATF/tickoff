@@ -16,6 +16,9 @@ Single source of truth for project state across sessions. Update it in every pul
 - Package manager: pnpm.
 - Speed is the priority. Rejected alternatives are in `docs/decisions/0001-stack.md`.
 - The repo name `tickoff` can change if the team prefers another.
+- Cache Components and partial prefetching are disabled (`docs/decisions/0002-disable-cache-components.md`).
+- Hosting: Vercel Hobby, owned by the maintainer (`docs/decisions/0003-hosting.md`). Changes reach `main` only through pull requests the maintainer approves.
+- Neon (AWS US East 1) and Vercel functions (`iad1`) are in the same region.
 
 ## Next
 
@@ -28,6 +31,9 @@ Single source of truth for project state across sessions. Update it in every pul
 - Submission deadline: the brief does not state a date.
 - Mutation mechanism (Server Actions or Route Handlers): decide in the first lists issue and record an ADR.
 - `CODE_OF_CONDUCT.md`: needs an enforcement contact before it can be added.
+- Branch protection on `main` and review criteria: to agree with the team leader. A sole approver cannot approve their own pull requests, so decide on a second reviewer or an admin bypass.
+- Whether a merged pull request authored by a teammate deploys on Vercel Hobby: check on the first teammate pull request.
+- Cloudflare as an alternative host: evaluate after the required features work.
 
 ## Known problems
 
