@@ -37,11 +37,11 @@ Rules from the brief: a feature that exists in code but does not work on the liv
 
 ## Deployment and technical
 
-- [ ] DEP-1 The app is live on a public HTTPS URL that opens without installing anything.
+- [x] DEP-1 The app is live on a public HTTPS URL that opens without installing anything.
 - [ ] DEP-2 The app stays up through the judging period.
 - [ ] SEC-1 Passwords are never stored in plain text.
 - [ ] SEC-2 Secrets and API keys are kept out of the repository.
-- [ ] SEC-3 All traffic is over HTTPS.
+- [x] SEC-3 All traffic is over HTTPS.
 - [ ] UX-1 The app is usable on a phone screen and a desktop browser.
 - [ ] UX-2 A first-time user can sign up, create a list and tick off an item without instructions.
 - [ ] REP-1 Another developer can run the app locally by following the README.

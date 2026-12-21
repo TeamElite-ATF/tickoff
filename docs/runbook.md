@@ -14,14 +14,15 @@ Defined in `.env.example`. Copy it to `.env.local` and fill in the values.
 
 | Variable | Purpose | How to get it |
 | --- | --- | --- |
-| `DATABASE_URL` | Neon Postgres connection string | Copy from your Neon project in the Neon console |
+| `DATABASE_URL` | Neon pooled connection string, used at runtime | Neon console, Connect dialog, with connection pooling on |
+| `DATABASE_URL_UNPOOLED`               | Neon direct connection string, used for migrations                                               | Same dialog, with connection pooling off                                                         |
 | `BETTER_AUTH_SECRET` | Signs sessions | Run `openssl rand -base64 32` |
 | `BETTER_AUTH_URL` | Base URL of the app | `http://localhost:3000` locally; the production URL on Vercel |
 
 ## Neon
 
 1. Create a project in the Neon console.
-2. Copy its connection string into `DATABASE_URL`.
+2. Copy the pooled connection string into `DATABASE_URL` and the direct one into `DATABASE_URL_UNPOOLED`.
 
 ## Vercel
 
