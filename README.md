@@ -5,7 +5,7 @@ A to-do list web app with user accounts, built in public for the warm-up exercis
 
 ## Status
 
-Documentation skeleton only. The app scaffold, live URL and test account do not exist yet. Progress is tracked in [`docs/requirements.md`](docs/requirements.md).
+Early build. The Next.js scaffold is deployed at https://tickoff-sepia.vercel.app and still shows the default page. Authentication, lists, items and the test account are not built yet. Progress is tracked in [`docs/requirements.md`](docs/requirements.md).
 
 ## What it does
 

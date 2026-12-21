@@ -5,7 +5,7 @@ A submission without the live URL is not judged.
 
 | Deliverable | Status | Value |
 | --- | --- | --- |
-| Live URL | Not deployed yet | |
+| Live URL | Scaffold deployed on Vercel Hobby (default page)  | https://tickoff-sepia.vercel.app|
 | Repository | Created | https://github.com/TeamElite-ATF/tickoff |
 | README | Skeleton committed; final version pending | `README.md` |
 | Test account | Not created yet | |

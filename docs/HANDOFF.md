@@ -8,7 +8,7 @@ Single source of truth for project state across sessions. Update it in every pul
 - Repo `TeamElite-ATF/tickoff`: public, MIT, created with initial commit `92df0ed`.
 - Documentation skeleton committed as `63d2b69` (README, CONTRIBUTING, `docs/`, issue and pull request templates).
 - Labels and one issue per requirement ID created (39 issues).
-- Next.js 16.5.3 scaffold with Tailwind added (lint and build pass locally). No database, deployment or test account yet.
+- Next.js 16.5.3 scaffold with Tailwind deployed to Vercel at https://tickoff-sepia.vercel.app (default page). Neon project exists. No schema, auth or test account yet.
 
 ## Decisions
 
@@ -22,9 +22,9 @@ Single source of truth for project state across sessions. Update it in every pul
 
 ## Next
 
-1. Connect Vercel and deploy the empty shell to get a live HTTPS URL.
-2. Create the Neon project, schema and migrations.
-3. Build auth, then lists, then items.
+1. Add Drizzle, the schema and migrations on the existing Neon project.
+2. Add Better Auth, then build auth, lists and items.
+3. Add the Vercel environment variables when auth lands.
 
 ## Open decisions
 
