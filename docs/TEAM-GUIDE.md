@@ -32,18 +32,17 @@ Needs Git, the GitHub CLI (`gh`) signed in to GitHub, Node.js 24, pnpm 10 and a 
 One-time setup:
 
 ```bash
-gh repo fork TeamElite-ATF/tickoff --clone
+gh repo clone TeamElite-ATF/tickoff
 cd tickoff
-git remote -v
 ```
 
-`git remote -v` should list `origin` (your copy) and `upstream` (TeamElite-ATF/tickoff).
+You are a collaborator, so you don't need a fork.
 
 For each issue:
 
 ```bash
 git checkout main
-git pull upstream main
+git pull origin main
 git checkout -b feat/12-toggle-done
 ```
 
