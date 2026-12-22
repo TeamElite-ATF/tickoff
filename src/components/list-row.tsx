@@ -1,14 +1,24 @@
 // src/components/list-row.tsx
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 
 import { deleteList, renameList } from "@/app/actions/lists";
 import { SubmitButton } from "@/components/submit-button";
 
 const plain = "rounded-md border border-line px-3 py-1.5";
 
-export function ListRow({ id, name }: { id: string; name: string }) {
+export function ListRow({
+  id,
+  name,
+  openCount,
+  children,
+}: {
+  id: string;
+  name: string;
+  openCount: number;
+  children: ReactNode;
+}) {
   const [mode, setMode] = useState<"view" | "rename" | "delete">("view");
   const [error, setError] = useState("");
 
@@ -28,7 +38,10 @@ export function ListRow({ id, name }: { id: string; name: string }) {
     <li className="py-3">
       {mode === "view" ? (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="min-w-0 flex-1 break-words">{name}</span>
+          <h2 className="min-w-0 flex-1 break-words font-display text-xl font-bold">
+            {name}
+          </h2>
+          <span className="text-sm text-muted">{openCount} open</span>
           <button type="button" className={plain} onClick={() => open("rename")}>
             Rename
           </button>
@@ -69,6 +82,7 @@ export function ListRow({ id, name }: { id: string; name: string }) {
           {error}
         </p>
       )}
+      {children}
     </li>
   );
 }
