@@ -56,4 +56,4 @@ End: update this file and `docs/requirements.md`, then commit with a Conventiona
 
 ## Isolation test log
 
-No runs yet.
+- Dec 22, 2026, live site: a second account saw none of the first account's lists. A forged edit of another user's item was rejected. Other forged requests were not tried.
