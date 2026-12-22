@@ -44,6 +44,7 @@ Follow [`docs/runbook.md`](docs/runbook.md).
 | `docs/runbook.md` | Local setup, environment variables, deployment |
 | `docs/testing.md` | Manual isolation checklist and test commands |
 | `docs/submission.md` | Deliverables for the judges |
+| `docs/TEAM-GUIDE.md`                     | How to pick up and finish a task, for everyone on the team                            |
 | `docs/HANDOFF.md` | Current state, next step and session protocol |
 | `docs/decisions/` | One short file per architectural decision |
 
