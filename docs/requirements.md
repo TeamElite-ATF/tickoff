@@ -42,8 +42,8 @@ Rules from the brief: a feature that exists in code but does not work on the liv
 - [x] SEC-1 Passwords are never stored in plain text.
 - [x] SEC-2 Secrets and API keys are kept out of the repository.
 - [x] SEC-3 All traffic is over HTTPS.
-- [ ] UX-1 The app is usable on a phone screen and a desktop browser.
-- [ ] UX-2 A first-time user can sign up, create a list and tick off an item without instructions.
+- [x] UX-1 The app is usable on a phone screen and a desktop browser.
+- [x] UX-2 A first-time user can sign up, create a list and tick off an item without instructions.
 - [x] REP-1 Another developer can run the app locally by following the README.
 
 ## Deliverables
@@ -51,7 +51,7 @@ Rules from the brief: a feature that exists in code but does not work on the liv
 - [x] SUB-1 Live URL of the deployed app.
 - [x] SUB-2 Repository link, shared with the judges if private.
 - [x] SUB-3 README covering what was built, stack and hosting, how to run it locally, and known issues.
-- [ ] SUB-4 Test account (email and password) with at least one list and a mix of done and open items.
+- [x] SUB-4 Test account (email and password) with at least one list and a mix of done and open items.
 - [ ] SUB-5 Optional: demo video of at most 3 minutes.
 
 ## Stretch goals
@@ -65,4 +65,4 @@ Only after every item above works.
 - [ ] STR-5 Share a list with another user.
 - [ ] STR-6 Automated tests that run on every push (CI).
 - [ ] STR-7 Accessibility: full keyboard use and screen-reader labels.
-- [ ] STR-8 Dark mode.
+- [x] STR-8 Dark mode.
