@@ -35,9 +35,8 @@ Defined in `.env.example`. Copy it to `.env.local` and fill in the values.
 ```bash
 pnpm install
 cp .env.example .env.local
+pnpm db:migrate
 pnpm dev
 ```
 
-Fill in `.env.local` using the table above. The dev server runs at http://localhost:3000. Before opening a pull request, run `pnpm lint` and `pnpm build`.
-
-Database migration and seed commands are added with the schema issue.
+Fill in `.env.local` using the table above. The dev server runs at http://localhost:3000. Before opening a pull request, run `pnpm lint` and `pnpm exec next build --webpack`.
