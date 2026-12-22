@@ -8,7 +8,10 @@ Single source of truth for project state across sessions. Update it in every pul
 - Repo `TeamElite-ATF/tickoff`: public, MIT, created with initial commit `92df0ed`.
 - Documentation skeleton committed as `63d2b69` (README, CONTRIBUTING, `docs/`, issue and pull request templates).
 - Labels and one issue per requirement ID created (39 issues).
-- Next.js 16.5.3 scaffold with Tailwind deployed to Vercel at https://tickoff-sepia.vercel.app (default page). Neon project exists. No schema, auth or test account yet.
+- Next.js 16.5.3 scaffold with Tailwind deployed to Vercel at https://tickoff-sepia.vercel.app (default page). Neon project exists. DEP-1 and SEC-3 verified (issues #19 and #23 closed).
+- Foundation code committed locally, not pushed: `src/db/index.ts` (pooled `pg` client, no schema passed yet), `src/lib/auth.ts`, `src/lib/auth-client.ts`, `src/app/api/auth/[...all]/route.ts`, `drizzle.config.ts`, generated `src/db/auth-schema.ts`, and `db:generate` and `db:migrate` scripts.
+- Installed: better-auth 1.7.31, drizzle-orm 0.45.4, pg, @vercel/functions, drizzle-kit 0.31.11.
+- Not done: `src/db/schema.ts` (lists, items), migrations, Vercel environment variables, any UI.
 
 ## Decisions
 
@@ -22,9 +25,9 @@ Single source of truth for project state across sessions. Update it in every pul
 
 ## Next
 
-1. Add Drizzle, the schema and migrations on the existing Neon project.
-2. Add Better Auth, then build auth, lists and items.
-3. Add the Vercel environment variables when auth lands.
+1. Add `src/db/schema.ts` (lists, items, referencing the generated `user` table), pass the schema to Drizzle in `src/db/index.ts`, then generate and run the first migration.
+2. Set the Vercel environment variables, then push the foundation to `main`. Pushing earlier fails the production build, because `src/db/index.ts` throws when `DATABASE_URL` is unset.
+3. Build sign-up and login (AUTH issues), then lists and items.
 
 ## Open decisions
 
@@ -34,6 +37,10 @@ Single source of truth for project state across sessions. Update it in every pul
 - Branch protection on `main` and review criteria: to agree with the team leader. A sole approver cannot approve their own pull requests, so decide on a second reviewer or an admin bypass.
 - Whether a merged pull request authored by a teammate deploys on Vercel Hobby: check on the first teammate pull request.
 - Cloudflare as an alternative host: evaluate after the required features work.
+- Vercel Fluid compute setting: not confirmed yet.
+- `DATABASE_URL_UNPOOLED` must be set in `.env.local` before `pnpm db:migrate`.
+- `docs/TEAM-GUIDE.md` describes a fork workflow, but teammates are collaborators with write access. Update it, then draft the WhatsApp message to the team (not requested yet).
+- Branch protection on `main` is not enabled, so collaborators can currently push to `main`.
 
 ## Known problems
 
