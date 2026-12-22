@@ -11,7 +11,7 @@ Single source of truth for project state across sessions. Update it in every pul
 - Next.js 16.5.3 scaffold with Tailwind deployed to Vercel at https://tickoff-sepia.vercel.app (default page). Neon project exists. DEP-1 and SEC-3 verified (issues #19 and #23 closed).
 - Foundation pushed to `main` (`7382546`). `feat/db-schema` adds `src/db/schema.ts`, moves the auth route under `src/app/`, and adds the first migration (applied to Neon).
 - Installed: better-auth 1.7.31, drizzle-orm 0.45.4, pg, @vercel/functions, drizzle-kit 0.31.11.
-- Auth is live (#1–#5, #21 closed). Lists are built. Not done: items.
+- Auth, lists and items are built. Not done: README, test account, isolation test log.
 
 ## Decisions
 
@@ -26,8 +26,7 @@ Single source of truth for project state across sessions. Update it in every pul
 
 ## Next
 
-1. Items (#10–#15, #18).
-2. Ship (#20, #22, #24–#30), then stretch goals.
+1. Ship (#20, #22, #24–#30), then stretch goals.
 
 ## Open decisions
 
