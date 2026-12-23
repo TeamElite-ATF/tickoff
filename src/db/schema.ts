@@ -4,6 +4,7 @@ import {
   boolean,
   check,
   index,
+  integer,
   pgTable,
   text,
   timestamp,
@@ -48,6 +49,7 @@ export const items = pgTable(
       .references(() => lists.id, { onDelete: "cascade" }),
     text: text("text").notNull(),
     done: boolean("done").default(false).notNull(),
+    position: integer("position").default(0).notNull(),
     createdAt: timestamp("created_at", { withTimezone: true })
       .defaultNow()
       .notNull(),
