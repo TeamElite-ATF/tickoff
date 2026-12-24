@@ -80,6 +80,7 @@ The feature works as the issue describes. After merging, the maintainer checks i
 ## Rules
 
 - Never commit passwords, keys or `.env` files.
+- Schema changes: merge the latest `main`, run `pnpm db:generate`, and commit the `drizzle/` files. Don't rename or drop anything the live code uses.
 - One issue per pull request, and keep changes small.
 - Do not edit files unrelated to your issue.
 - If Vercel shows a message or a failed check on your pull request, ignore it and tell the maintainer.
