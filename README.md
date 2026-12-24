@@ -3,7 +3,25 @@
 
 A to-do list web app with user accounts.
 
-Live app: https://tickoff-sepia.vercel.app
+## Live Demo
+
+**Application:** https://tickoff-sepia.vercel.app
+
+### Demo Account
+
+Use the following credentials to explore Tickoff:
+
+| Field | Details |
+|---|---|
+| URL | https://tickoff-sepia.vercel.app |
+| Email | demo@tickoff.com |
+| Password | Demo@2026! |
+
+The demo account is provided for evaluation and demonstration purposes.
+
+## Demo Walkthrough
+
+Watch the [Tickoff demo walkthrough](docs/media/tickoff-demo-walkthrough.mp4) to see the application's main features and user workflow.
 
 ## What was built
 
