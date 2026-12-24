@@ -27,7 +27,7 @@ Defined in `.env.example`. Copy it to `.env.local` and fill in the values.
 ## Vercel
 
 1. Import the `TeamElite-ATF/tickoff` repository.
-2. Add the three environment variables above in the project settings. Use the production URL for `BETTER_AUTH_URL`.
+2. Add the four environment variables above in the project settings. Use the production URL for `BETTER_AUTH_URL`.
 3. Deploy. Every pull request gets a preview deployment once the project is connected.
 
 ## Local commands
