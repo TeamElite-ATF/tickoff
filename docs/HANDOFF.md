@@ -24,9 +24,18 @@ Single source of truth for project state across sessions. Update it in every pul
 - `main` is protected by the `protect-main` ruleset: pull request with code owner approval; admins can bypass on pull requests only.
 - Neon (AWS US East 1) and Vercel functions (`iad1`) are in the same region.
 
+## Update (Dec 23, 2026) — STR-2 implementation prepared
+
+- Added persistent per-list item ordering through `items.position`.
+- Added migration `drizzle/0001_reorder_items.sql`, including a stable backfill that preserves each list's previous creation order.
+- Added a drag handle, drag-and-drop reordering, and up/down controls for keyboard/touch alternatives.
+- Added a server-side reorder action that checks the signed-in user's list ownership and requires the submitted IDs to be an exact, duplicate-free permutation of that list's items.
+- Updated README and manual verification steps. STR-2 remains unchecked until the feature is deployed and verified on the live URL.
+- Validation: Neon development-branch migration applied successfully; pnpm lint and pnpm build passed; browser verification confirmed drag-and-drop and arrow reordering persist after reload. No automated pnpm test script is configured.
+
 ## Next
 
-1. Stretch goals.
+1. Open the STR-2 pull request from feat/33-reorder-items; after approval and merge, deploy and verify the live URL.
 
 ## Open decisions
 

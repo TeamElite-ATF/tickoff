@@ -11,6 +11,7 @@ Live app: https://tickoff-sepia.vercel.app
 - Create, rename and delete lists, with a confirmation before deleting.
 - Add, edit, complete, reopen and delete items.
 - Each list shows how many items are open.
+- Reorder items within a list by dragging the handle, or use the accessible up/down controls.
 - Data is stored on the server, and each user can reach only their own.
 
 ## Stack and hosting

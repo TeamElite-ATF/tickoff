@@ -3,7 +3,7 @@ import { asc, eq } from "drizzle-orm";
 
 import { AddItemForm } from "@/components/add-item-form";
 import { CreateListForm } from "@/components/create-list-form";
-import { ItemRow } from "@/components/item-row";
+import { ItemList } from "@/components/item-list";
 import { ListRow } from "@/components/list-row";
 import { SignOutButton } from "@/components/sign-out-button";
 import { db } from "@/db";
@@ -12,17 +12,30 @@ import { requireUser } from "@/lib/session";
 
 export default async function Home() {
   const user = await requireUser();
-  const rows = await db
-    .select({ id: lists.id, name: lists.name })
-    .from(lists)
-    .where(eq(lists.userId, user.id))
-    .orderBy(asc(lists.createdAt));
-  const itemRows = await db
-    .select({ id: items.id, listId: items.listId, text: items.text, done: items.done })
-    .from(items)
-    .innerJoin(lists, eq(items.listId, lists.id))
-    .where(eq(lists.userId, user.id))
-    .orderBy(asc(items.createdAt));
+  const [rows, itemRows] = await Promise.all([
+    db
+      .select({ id: lists.id, name: lists.name })
+      .from(lists)
+      .where(eq(lists.userId, user.id))
+      .orderBy(asc(lists.createdAt)),
+
+    db
+      .select({
+        id: items.id,
+        listId: items.listId,
+        text: items.text,
+        done: items.done,
+        position: items.position,
+      })
+      .from(items)
+      .innerJoin(lists, eq(items.listId, lists.id))
+      .where(eq(lists.userId, user.id))
+      .orderBy(
+        asc(items.listId),
+        asc(items.position),
+        asc(items.createdAt),
+      ),
+  ]);
 
   return (
     <main className="mx-auto w-full max-w-2xl px-6 py-8">
@@ -44,11 +57,23 @@ export default async function Home() {
                 name={list.name}
                 openCount={own.filter((item) => !item.done).length}
               >
-                <ul className="mt-2">
-                  {own.map((item) => (
-                    <ItemRow key={item.id} id={item.id} text={item.text} done={item.done} />
-                  ))}
-                </ul>
+                <ItemList
+                  key={`${list.id}:${JSON.stringify(
+                    own.map(({ id, text, done, position }) => [
+                      id,
+                      text,
+                      done,
+                      position,
+                    ])
+                  )}`}
+                  listId={list.id}
+                  items={own.map(({ id, text, done, position }) => ({
+                    id,
+                    text,
+                    done,
+                    position,
+                  }))}
+                />
                 <AddItemForm listId={list.id} listName={list.name} />
               </ListRow>
             );

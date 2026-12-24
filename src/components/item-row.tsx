@@ -22,7 +22,7 @@ export function ItemRow({ id, text, done }: { id: string; text: string; done: bo
   }
 
   return (
-    <li className="py-2">
+    <div className="min-w-0 flex-1 py-2">
       {editing ? (
         <form action={run(editItem)} className="flex flex-wrap items-center gap-2">
           <input type="hidden" name="id" value={id} />
@@ -73,6 +73,6 @@ export function ItemRow({ id, text, done }: { id: string; text: string; done: bo
           {error}
         </p>
       )}
-    </li>
+    </div>
   );
 }

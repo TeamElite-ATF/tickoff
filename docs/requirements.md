@@ -59,7 +59,7 @@ Rules from the brief: a feature that exists in code but does not work on the liv
 Only after every item above works.
 
 - [ ] STR-1 Due dates on items, with overdue items highlighted.
-- [ ] STR-2 Reorder items by drag and drop.
+- [ ] STR-2 Reorder items by drag and drop. (Implemented in code; keep unchecked until verified on the live URL.)
 - [ ] STR-3 Filter a list by All, Open and Done; "clear completed" button.
 - [ ] STR-4 Password reset by email, or sign-in with Google or GitHub.
 - [ ] STR-5 Share a list with another user.

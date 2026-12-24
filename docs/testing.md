@@ -23,3 +23,15 @@ Each pull request lists how to verify its feature in the pull request template. 
 ## Evidence
 
 Record the date and result of each full isolation run in `docs/HANDOFF.md`.
+
+## STR-2 — Reorder items by drag and drop
+
+- [ ] Create a list with at least three items and drag the last item to the top.
+- [ ] Confirm the visual order changes immediately and the saved order remains after a page refresh.
+- [ ] Use the up/down controls to move an item; confirm the same persistence.
+- [ ] Add a new item after reordering; confirm it appears at the end.
+- [ ] Edit, complete, reopen and delete items after reordering; confirm each operation still works.
+- [ ] Repeat with two lists; confirm reordering one list does not affect the other.
+- [ ] Sign in as a second user and verify that user cannot reorder the first user's items.
+- [ ] Submit malformed, duplicate, missing and foreign item IDs to the reorder action; confirm the request is rejected without changing the list.
+- [ ] Verify drag-and-drop and the up/down controls on a phone-sized viewport and desktop.
